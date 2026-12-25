@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>تيا كت ستوديو</title>
+<meta name="claude:search" content="Bilingual Arabic and English product website for Tia Cut Studio Pro, a plugin for Premiere Pro, After Effects and DaVinci Resolve. A Coming Soon banner with a working hourglass, what is new in version 1.2, a guided live tour of its templates, assistant, glass panels, colour tones and zoom moves, a searchable list of 50 tools, and an order builder. Dark violet landing page with tools orbiting the logo and a curved wall of reel clips.">
+<meta name="description" content="قص الصمت، كابشن، نصوص متحركة، زووم، ألوان وصوت. اختر الأداة أو اكتب طلبك للمساعد، والنتيجة تنزل على التايملاين.">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main" data-t="skip">انتقل إلى المحتوى</a>
+<a id="promo" href="#price" hidden></a>
+<header>
+  <a class="logo" href="#top"><img src="assets/word.png" alt="Tia Cut Studio" width="160" height="59"></a>
+  <nav><a href="#new" data-t="nav_new">الجديد</a><a href="#tour" data-t="nav_try">جولة</a><a href="#tools" data-t="nav_tools">الأدوات</a><a href="#how" data-t="nav_how">كيف تبدأ</a><a href="#price" data-t="nav_price">الأسعار</a><a href="#faq" data-t="nav_faq">الأسئلة</a></nav>
+  <div class="acts"><div class="lang" role="group" dir="ltr"><button type="button" lang="en" data-lang="1" aria-label="English">EN</button><button type="button" lang="ar" data-lang="0" aria-label="العربية">ع</button></div>
+  <button id="theme" type="button"></button>
+  <a class="btn" href="#price" data-t="order">اطلب نسختك</a></div>
+  <i id="prog" aria-hidden="true"></i>
+</header>
+
+<main id="main">
+<section id="soon">
+  <div class="soon">
+    <canvas id="dust" aria-hidden="true"></canvas>
+    <button id="glass" type="button"><span class="hg"><i class="cap"></i><i class="post"></i><i class="post b"></i><span id="sand"></span><i class="cap b"></i></span></button>
+    <div class="words"><h2><span data-t="s_h">قريباً</span></h2><p data-t="s_p">تيا كت ستوديو برو في الطريق إليك. إضافة واحدة لبريمير وأفتر إفكتس ودافنشي.</p><div id="until"></div></div>
+    <div class="cta"><a class="btn big" href="#new" data-t="s_new">شاهد الجديد</a><a class="btn ghost big" href="#price" data-t="s_o">جهّز طلبك</a></div>
+  </div>
+</section>
+<section id="top" class="hero">
+  <div class="say">
+    <ul class="pills"><li data-t="b_pr">Premiere Pro · After Effects · DaVinci Resolve</li><li data-t="b_ar">عربي وإنجليزي</li></ul>
+    <h1 data-t="h_hero">50 أداة تدور <em>حول فكرتك</em></h1>
+    <p data-t="p_hero">قص الصمت، كابشن، نصوص متحركة، زووم، ألوان وصوت. اختر الأداة أو اكتب طلبك للمساعد، والنتيجة تنزل على التايملاين.</p>
+    <div class="cta"><a class="btn big" href="#price" data-t="order">اطلب نسختك</a><a class="btn ghost big" href="#tour" data-t="go_try">جرّبه هنا</a></div>
+    <ul class="ticks" data-l="l_hero"></ul>
+  </div>
+  <div class="orbit" aria-hidden="true"><i class="r1"></i><i class="r2"></i><img class="core" src="assets/icon.png" alt="" width="190" height="190"><div id="orb"></div><b id="front"></b></div>
+</section>
+
+<ul id="stats"></ul>
+
+<section id="hosts">
+  <div class="lead"><h2 data-t="x_h">إضافة واحدة، <em>ثلاثة برامج</em></h2><p data-t="x_p">الشاشات والقوالب نفسها أينما تعمل، والنتيجة تنزل بالطريقة التي يفهمها كل برنامج.</p></div>
+  <div class="hosts"><div id="hostt" role="tablist"></div><div id="hostv" aria-hidden="true"></div><dl id="hostd"></dl></div>
+</section>
+
+<section id="new">
+  <div class="lead"><h2 data-t="n_h">الجديد في <em>الإصدار 1.2</em></h2><p data-t="n_p">الصور من الأداة نفسها: شاشاتها وقوالبها كما ستراها.</p></div>
+  <article class="screen vfxd"><div>
+    <div class="stage"><canvas id="cv_vfx" width="1120" height="630" role="img"></canvas><button class="pp" type="button" data-for="vfx"></button></div>
+    <div class="insp">
+      <h3 data-t="n_vfx">VFX كابشن</h3><p data-t="d_vfx">كلمات متداخلة بشكلين: واحد للكلام العادي وآخر للكلمات المهمة. اكتب جملتك، ثم اضغط أي كلمة لتميّزها.</p>
+      <label for="vq"><span data-t="f_vfx">جملتك</span><input id="vq" maxlength="70" autocomplete="off" dir="auto"></label>
+      <div id="vwords" class="chips" role="group"></div>
+    </div>
+    <div id="vlooks" class="chips" role="group"></div></div>
+  </article>
+  <ul id="news"></ul>
+</section>
+
+<section id="tour">
+  <div class="lead"><h2 data-t="h_try">جرّب الأدوات <em>بنفسك هنا</em></h2><p data-t="p_try">ما تراه ليس تسجيلاً. هذه قوالب الإضافة نفسها تعمل على كلامك وصورك.</p></div>
+  <div class="tour">
+    <ol id="path"></ol>
+    <div class="screen">
+      <div data-pane="text">
+        <div class="stage"><canvas id="cv_text" width="1120" height="630" role="img"></canvas><button class="pp" type="button" data-for="text"></button></div>
+        <div class="insp">
+        <div class="fields"><label for="w1"><span data-t="f_word">كلمتك</span><input id="w1" maxlength="26" autocomplete="off" dir="auto" value="بداية جديدة"></label><label for="w2"><span data-t="f_small">السطر الصغير</span><input id="w2" maxlength="26" autocomplete="off" dir="auto" value="اليوم"></label></div>
+        <div id="pick_text" class="chips" role="group"></div>
+        </div>
+      </div>
+      <div data-pane="ask" hidden>
+        <div class="desk"><ol id="steps" aria-live="polite"></ol><div id="tl" aria-hidden="true"></div></div>
+        <div class="insp">
+        <form id="askf"><label class="vh" for="q" data-t="f_ask">اكتب طلباً</label><div class="row"><input id="q" autocomplete="off" dir="auto"><button class="btn" data-t="run">نفّذ</button></div></form>
+        <div id="ready" class="chips"></div><small data-t="ask_note">تجربة توضيحية: فهم الجملة حقيقي كما في الأداة، والتايملاين مرسوم للشرح.</small>
+        </div>
+      </div>
+      <div data-pane="play" hidden>
+        <div class="stage"><canvas id="cv_play" width="1120" height="630" role="img"></canvas><p class="wait" data-t="loading">جارٍ تحميل المحرك</p><button class="pp" type="button" data-for="play"></button></div>
+        <div class="insp">
+        <div id="pick_play" class="chips" role="group"></div>
+        <label for="t_play" id="l_play"><span data-t="f_text">النص</span><textarea id="t_play" rows="2" dir="auto"></textarea></label>
+        <div id="l_pics" hidden><input id="pics" class="vh" type="file" accept="image/*" multiple><label class="btn ghost" for="pics" data-t="f_pics">استخدم صورك</label><small data-t="pics_note">تبقى الصور في متصفحك ولا تُرفع.</small></div>
+        <small id="hint" data-t="drag_glass">اسحب الزجاج فوق الصورة</small>
+        </div>
+      </div>
+      <div data-pane="tone" hidden>
+        <div class="cmp"><canvas id="cv_tone" width="1120" height="630" role="img"></canvas><i id="bar"></i><span class="tag" data-t="before">الأصل</span><span class="tag r" id="tname"></span><input id="split" type="range" min="0" max="100" value="50"></div>
+        <div class="insp">
+        <div id="tones" class="chips"></div><label class="inline" for="lights"><span data-t="light">الإضاءة</span><select id="lights"></select></label>
+        </div>
+      </div>
+      <div data-pane="zoom" hidden><div id="zooms"></div><div class="insp"><h3 data-t="h_zoom">40 حركة زووم</h3><p data-t="p_zoom">ترى الحركة على شاشة صغيرة قبل أن تطبقها على مقطعك.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="reels">
+  <div class="lead"><h2 data-t="h_reels">مقاطع خرجت <em>من الأداة كما هي</em></h2><p data-t="p_reels">اسحبها يميناً ويساراً. كل مقطع صُنع بقالب من قوالب الإضافة.</p></div>
+  <div class="ring"><div id="mar"></div></div><button class="btn ghost" id="stop" type="button"></button>
+</section>
+
+<section id="local">
+  <div class="lead"><h2 data-t="h_local">أغلب العمل <em>لا يغادر جهازك</em></h2><p data-t="p_local">أغلب الأدوات لا ترسل الفيديو إلى أي مكان، ولا تستهلك رصيداً.</p></div>
+  <ul id="ledger"></ul>
+</section>
+
+<section id="tools">
+  <div class="lead"><h2 data-t="h_tools">كل أداة <em>في مكانها</em></h2><p data-t="p_tools">لا تنتقل بين إضافات متفرقة. ابحث عن الأداة أو تصفحها حسب نوع العمل.</p></div>
+  <div class="bar"><label class="vh" for="find" data-t="f_find">ابحث عن أداة</label><input id="find" type="search" autocomplete="off"><div id="cats" class="chips"></div></div>
+  <ul id="list"></ul><p id="none" hidden data-t="none">لا توجد أداة بهذا الاسم.</p>
+  <button id="more" class="btn ghost" type="button" data-t="more">اعرض كل الأدوات</button>
+</section>
+
+<section id="how"><div class="lead"><h2 data-t="h_how">من التثبيت <em>إلى أول مقطع</em></h2></div><ol id="howl"></ol></section>
+
+<section id="price">
+  <div class="lead"><h2 data-t="h_price">نسخة واحدة، <em>بلا أدوات مقفلة</em></h2><p data-t="p_price">الأسعار تُعلن عند الإطلاق. جهّز طلبك الآن وانسخه.</p></div>
+  <form id="order">
+    <div class="what"><h3 id="pname"></h3><p data-t="d_cut">إضافة لبريمير وأفتر إفكتس ودافنشي، بكل أدواتها دون تجزئة</p><ul id="inc"></ul></div>
+    <div class="side">
+      <fieldset><legend data-t="q_term">المدة</legend><div id="terms" class="seg"></div></fieldset>
+      <fieldset class="line"><legend data-t="q_dev">عدد الأجهزة</legend><div class="dev"><button type="button" id="less">−</button><output id="dev">1</output><button type="button" id="plus">+</button></div></fieldset>
+      <div class="sum"><span data-t="total">السعر</span><strong id="sum"></strong></div>
+      <pre id="otext" dir="auto"></pre>
+      <div class="row" id="obtn"></div>
+    </div>
+  </form>
+</section>
+
+<section id="faq"><div class="lead"><h2 data-t="h_faq">قبل <em>أن تطلب</em></h2></div><div id="faql"></div></section>
+
+<section><div class="end"><h2 data-t="h_end">مقطعك القادم <em>ينتظر</em></h2><a class="btn big" href="#price" data-t="order">اطلب نسختك</a></div></section>
+</main>
+
+<footer><img src="assets/word.png" alt="Tia Cut Studio" width="130" height="48"><nav id="fnav"></nav><p data-t="legal">منتج مستقل، غير تابع لشركة Adobe أو Blackmagic Design. أسماء البرامج علامات تجارية لأصحابها.</p></footer>
+<a id="wa" hidden target="_blank" rel="noopener"></a>
+<script src="content.js"></script>
+<script>if (location.protocol !== 'file:') document.write('<script src="data/edits.js"><\/script>'); // your edits from the admin page</script>
+<script src="tools.js"></script>
+<script src="engine/text.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
